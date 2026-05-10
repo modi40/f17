@@ -1,0 +1,58 @@
+<div style="background-color: #eee; padding: 20px; font-family: sans-serif;">
+  <h1>M.Sc (CS) Sem-II Syllabus</h1>
+  
+  <nav>
+    <span (click)="showSyllabus('OS')" style="cursor: pointer; color: blue;">Operating Systems</span> |
+    <span (click)="showSyllabus('DBMS')" style="cursor: pointer; color: blue;">Advanced DBMS</span> |
+    <span (click)="showSyllabus('FSD')" style="cursor: pointer; color: blue;">Full Stack Development</span> |
+    <span (click)="showSyllabus('DAA')" style="cursor: pointer; color: blue;">Algorithms (DAA)</span> |
+    <span (click)="showSyllabus('MAD')" style="cursor: pointer; color: blue;">Mobile App Dev</span>
+  </nav>
+</div>
+
+<div style="padding: 20px; font-family: sans-serif;">
+  <div *ngIf="selectedSubject === 'OS'">
+    <h2>CS-201: Advanced Operating Systems</h2>
+    <ul>
+      <li>Process Management and Scheduling</li>
+      <li>Memory Management and Virtual Memory</li>
+      <li>Distributed Systems</li>
+    </ul>
+  </div>
+
+  <div *ngIf="selectedSubject === 'DBMS'">
+    <h2>CS-202: Advanced DBMS</h2>
+    <ul>
+      <li>NoSQL Databases (MongoDB)</li>
+      <li>Data Warehousing</li>
+      <li>Query Optimization</li>
+    </ul>
+  </div>
+
+  <div *ngIf="selectedSubject === 'FSD'">
+    <h2>CS-560-MJ: Full Stack Development - I</h2>
+    <ul>
+      <li>Frontend Technologies (HTML5, CSS3, JavaScript)</li>
+      <li>Modern Frameworks (Angular/React)</li>
+      <li>Backend Integration and API Design</li>
+    </ul>
+  </div>
+
+  <div *ngIf="selectedSubject === 'DAA'">
+    <h2>CS-551-MJ: Design and Analysis of Algorithms</h2>
+    <ul>
+      <li>Asymptotic Notations (Complexity Analysis)</li>
+      <li>Divide and Conquer, Greedy Approach</li>
+      <li>Dynamic Programming and NP-Completeness</li>
+    </ul>
+  </div>
+
+  <div *ngIf="selectedSubject === 'MAD'">
+    <h2>CS-552-MJ: Mobile App Development Technologies</h2>
+    <ul>
+      <li>Introduction to Android/iOS Platforms</li>
+      <li>UI Components and Layouts</li>
+      <li>Intent, Services, and SQLite Database</li>
+    </ul>
+  </div>
+</div>
